@@ -14,7 +14,7 @@
     "@devhub/api-client": "workspace:*",
     "@devhub/contracts": "workspace:*",
     "@devhub/ui": "workspace:*",
-    "@hookform/resolvers": "^5.9.1",
+    "@hookform/resolvers": "^7.0.24",
     "@hugeicons/core-free-icons": "^4.3.5",
     "@tanstack/react-query": "^5.104.3",
     "@tanstack/react-router": "^1.170.44",
