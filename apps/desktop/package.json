@@ -12,7 +12,7 @@
     "package": "node --disable-warning=ExperimentalWarning ../../scripts/pack-desktop.ts"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.12",
     "electron": "44.9.0",
     "electron-builder": "^26.15.3",
     "electron-updater": "^6.8.9",
